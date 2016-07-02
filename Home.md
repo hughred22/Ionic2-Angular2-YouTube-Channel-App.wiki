@@ -18,11 +18,11 @@ Via SSH
 
 Install node packages
 
-`npm install`
+    `npm install`
 
 To run the app
 
-`ionic serve`
+    `ionic serve`
 
 ## This Application was tested with the following environment 
 
